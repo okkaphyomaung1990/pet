@@ -1,0 +1,14 @@
+{
+  "name": "kindred-paws-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/local.js",
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "dev": "node src/local.js"
+  }
+}

@@ -1,0 +1,6 @@
+data/
+dist/
+*.tar.gz
+.env
+.env.*
+!.env.example
